@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Virtual Upside Down</title>
+        <link rel="icon" href="img/MonsterIcon.ico" />
+        <link href="reset.css" rel="stylesheet" />
+        <link href="styles.css" rel="stylesheet" />
+    </head>
+
+    <body>
+        <div class="particles">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+
+        <!-- Navigation Bar -->
+        <div class="navbar">
+            <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#help">How to Help</a></li>
+            <li><a href="#">Explore Others' Stories</a></li>
+            <li><button id="theme-button">Toggle Light Mode</button></li>
+            </ul>
+        </div>
+
+        <div class="header-container" id="home">
+            <div id="title-area">
+                <h1 class="glowtitle">The Upside Down Exists Online</h1>
+                <h2>Don't Let Cyberbullying Pull You Under</h2>
+                <button class="header-button">How to Escape the Upside Down</button>
+                <button class="header-button">Share Your Story</button>
+                <button class="header-button" id="reduce-motion-button">Reduce Motion</button>
+            </div>
+            
+            <!---Bottom Row-->
+            <div id="content-row">
+                <!----Left Side-->
+                <div class="header-item revealable" id="about">
+                    <h2>About Cyberbullying</h2>
+                    <p>
+                        Cyberbullying is a growing issue that affects millions of people, especially among teenagers and young adults who are active on social media and other online platforms. Cyberbullying can happen anytime and anywhere such as through messages, comments, posts, or online interactions. These negative experiences can have serious effects on the mental health of victims, including depression, anxiety, low self-esteem, and feelings of loneliness. It is critical to raise awareness about cyberbullying, so more people can learn to recognize the problem, support others, and create a safer environment online for everyone to enjoy.
+                    </p>
+                </div>
+
+                <!-- RIGHT SIDE -->
+                <div class="header-item revealable">
+                    <img class="header-img" src="img/CyberbullyingVictim.jpg" alt="Person experiencing cyberbullying" width="200">
+                    <h3>Behind every screen is a real person with real feelings</h3>
+
+                    <img class="header-img" src="img/CyberBully.webp" alt="Silhouette in front of a screen" width="200">
+                    <h3>Don't be the monster behind it all</h3>
+                </div>
+            </div>
+
+        </div>
+        
+    <!-- Part 2: Flexbox Layout Starter Code -->
+    <div class="flex-container">
+        <div class="flex-item"></div>
+        <div class="flex-item"></div>
+        <div class="flex-item"></div>
+    </div> 
+
+    <div class="petition revealable" id="petition">
+        <h2>Sign Our Petition 📢 </h2>
+        
+        <div class="petition-container">
+
+            <div class="petition-para">
+                <p>Cyberbullying can have a serious impact on a person's mental health, 
+                    confidence, and overall well-being. By signing this petition, you are 
+                    supporting a safer and more respectful online environment where everyone 
+                    feels valued and protected. Together, we can raise awareness, encourage 
+                    kindness, and help create strong support systems for those affected by 
+                    cyberbullying. Your voice can help make a difference and remind others 
+                    that they are not alone.
+                </p>
+            </div>
+            <div class="signatures">
+                <p>🖊 Julia from Boca Raton supports this.</p>
+                <p>🖊 Pedro from Miami supports this.</p>
+                <p>🖊 Anna from West Palm Beach supports this.</p>
+                <!-- Stretch: Add counter -->
+                <p id="counter">🖊 3 people have signed this petition and support this cause.</p>
+            </div>
+        </div>
+        
+        <!--- Modal -->
+        <div id="thanks-modal" class="modal">
+            <!-- Modal content -->
+             <div class="modal-content">
+                <div id="modal-text-container">
+                    <p id="thanks-modal-content"></p>
+                    <button id="close-modal">Close</button>
+                </div>
+                <img id="modal-img" src="https://media3.giphy.com/media/v1.Y2lkPTZjMDliOTUyNW9maGZqZDloM2lyd3l3eG93cnE0Y3E1dDVtOTdraDcxYmV3bDR6cCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dwRJb2uq06LlL7eMMs/200.gif" alt="Max and Eleven happy">
+             </div>
+
+        </div>
+
+            <!--- Sign Petition Form --->
+        <form id="sign-petition" title="sign-petition">
+            <label for="name">Name:</label>
+            <input type="text" id="name">
+            <label for="hometown">Hometown:</label>
+            <input type="text" id="hometown">
+            <label for="email">Email:</label>
+            <input type="text" id="email">
+        </form>
+        <!--- Sign Now Button --->
+        <button id="sign-now-button">Sign Now</button>
+    </div>
+
+    <div class="footer" id="help">
+        <a href="https://www.stopbullying.gov/cyberbullying/what-is-it">Learn More About Cyberbullying</a>
+        <br>
+        <a href="https://www.usa.gov/features/the-988-lifeline-and-other-mental-health-services#:~:text=Call%201%2D800%2D662%2D,for%20the%20help%20you%20need.">National Mental Health Hotline</a>
+    </div>
+
+
+        <script src="index.js"></script>
+    </body>
+</html>
